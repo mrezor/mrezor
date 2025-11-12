@@ -14,7 +14,7 @@ In my spare time, I play 🏀 basketball, 🎮 video games.
 - [Node.js.](https://nodejs.org/en)
 - [Discord.js.](https://discord.js.org/#/)
 - Spigot API. (**Minecraft**)
-- React.JS (**In training**)
+- Python.
 
 
 ### Contact me 🤝
@@ -40,7 +40,7 @@ Dans mes temps libres, je joue au 🏀 basket-ball, aux 🎮 jeux vidéo.
 - [Node.js.](https://nodejs.org/en)
 - [Discord.js.](https://discord.js.org/#/)
 - Spigot API. (**Minecraft**)
-- React.JS (**En apprentissage**)
+- Python.
 
 
 ### Contacte moi 🤝
