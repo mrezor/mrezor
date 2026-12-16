@@ -1,6 +1,11 @@
 ### In English.
 ### Hey there 👋
-Welcome to my page! I am MRezor, **JS/LUA/JAVA** developer. I come from :fr: **France**.
+Welcome to my page! I am MRezor, **JS/LUA/JAVA** developer. I come from <img
+  src="https://flagcdn.com/16x12/fr.png"
+  srcset="https://flagcdn.com/32x24/fr.png 2x, https://flagcdn.com/48x36/fr.png 3x"
+  width="16"
+  height="12"
+  alt="France"> **France**.
 
 In my spare time, I play 🏀 basketball, 🎮 video games.
 
